@@ -7,9 +7,9 @@ Hi, I'm **Promise Adesina**, a Computer Science and Engineering graduate of Obaf
 | Project | What it does | Key result | Tools |
 |---|---|---|---|
 | [Car Insurance Claim Prediction](car-insurance-claims/) | Predicts whether a customer will file a claim and shows which factors drive claims | Logistic regression: test AUC 0.893, 86% recall on claims | Python, pandas, scikit-learn, Matplotlib, Seaborn |
-| Diabetes Prediction | Predicts diabetes status and shows the effect of family history | Coming soon | Python, Polars, XGBoost |
+| Diabetes Prediction | Predicts diabetes status and shows the effect of family history |  Python, Polars, XGBoost |
 | 30-Day ICU Readmission (undergraduate thesis) | Multimodal model fusing an LSTM with attention and XGBoost to predict unplanned ICU readmission | AUROC 0.7301, AUPRC 0.2731 | Python, PyTorch, Polars, XGBoost, ClinicalBERT |
-| Queuing Systems Research | Group study of queues at three university sites | Coming soon | Operations research, queuing theory |
+| Queuing Systems Research | Group study of queues at three university sites | Operations research, queuing theory |
 
 The thesis uses MIMIC-IV, which cannot be shared. That folder will contain code and aggregate results only, with no patient data.
 
@@ -27,4 +27,4 @@ Each project has its own folder with a README that explains the problem, data, a
 
 - Email: adesinapromise01@gmail.com
 - LinkedIn: [linkedin.com/in/promiseaan](https://linkedin.com/in/promiseaan)
-- GitHub: [github.com/promiseAan](https://github.com/promiseAan)
+
