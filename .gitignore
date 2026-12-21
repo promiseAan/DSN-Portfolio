@@ -220,4 +220,23 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
-.streamlit/secrets.toml
+.streamlit/secrets.# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environments and secrets
+.env
+venv/
+.venv/
+
+# Data (never commit restricted or large datasets)
+*.csv
+!sample_*.csv
+*.parquet
+*.xlsx
+data/
+
+# MIMIC / thesis data safety
+mimic*/
+*.db
