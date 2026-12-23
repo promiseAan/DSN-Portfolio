@@ -98,7 +98,6 @@ Customers are flagged as high risk when their predicted claim probability passes
 
 - `GENDER`, `RACE` and `POSTAL_CODE` are sensitive features. Using them to price or judge customers can be unfair or illegal. A next step is to retrain without them and compare performance and error rates across groups.
 - The decision threshold is the default 0.5. It could be tuned if missed claims cost more than false alarms.
-- The data has no claim amounts or dates, so the project predicts whether a claim occurs, not how large it is.
 - Possible extensions: SHAP explanations, probability calibration, and gradient boosting with hyperparameter tuning.
 
 ## How to run
