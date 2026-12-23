@@ -108,7 +108,6 @@ pip install -r requirements.txt
 jupyter notebook notebook.ipynb
 ```
 
-Place the dataset CSV in a `data/` folder and update the file path in the first cells of the notebook.
 
 ## Tools
 
