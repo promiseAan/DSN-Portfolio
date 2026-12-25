@@ -108,8 +108,7 @@ The rate is 5.5 percentage points higher with a family history. The odds ratio i
 pip install -r requirements.txt
 jupyter notebook diabetes-analysis.ipynb
 ```
-
-Place the dataset CSV in a `data/` folder and update the file path in the first cell of the notebook.
+The dataset link: /kaggle/input/diabetes-health-dataset-analysis
 
 ## Tools
 
